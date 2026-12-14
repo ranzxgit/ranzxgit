@@ -32,6 +32,7 @@ I'm passionate about programming, building applications, and learning new techno
 - Become a Software Engineer / Full-Stack Developer
 - Build useful, real-world applications
 - Keep improving my programming skills
+- Prepare for a successful career in the tech industry
 
 
 ## 🎮 Beyond Code
